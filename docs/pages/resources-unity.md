@@ -26,6 +26,7 @@ permalink: /resources/unity
 |selfdriven Services|VHNZRX|
 |selfdriven Foundation|YK2ZEW|
 |Jo Allum|KUGFFN-JA|
+|Sandeep Pandey|KUGFFN-SP|
 
 ## Other
 - [Article](https://x.com/krabalot/status/1971709580817076530?s=46&t=M_z10jf1hWN5hn7liKVlVA)

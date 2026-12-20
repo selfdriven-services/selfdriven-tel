@@ -1,15 +1,13 @@
 title: "selfdriven Tel"
-description: "Telecommunication Network Services"
-baseurl: ""
-url: ""
+description: "selfdriven Telecommunication Services. With Unetwork, anyone can earn crypto rewards directly from their mobile phone by verifying the global telecom grid."
 context: "tel"
-repo: "selfdriven-services/selfdriven-tel"
-defaults:
-  - scope:
-      path: "pages"
-      type: "pages"
-    values:
-      layout: default
+repo: "selfdriven-tel"
+
+# url and baseurl are left unset on purpose. GitHub Pages fills them in at build time,
+# so the same build works at <org>.github.io/<repo>/ and, once CNAME is added, at the
+# custom domain. Every internal link goes through the relative_url filter.
+
+activation_form: "https://activate.selfdriven.tel"
+
 plugins:
-  - jekyll-feed
-  - jekyll-seo-tag
+  - jekyll-sitemap

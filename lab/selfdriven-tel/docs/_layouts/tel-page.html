@@ -1,0 +1,33 @@
+---
+layout: tel
+---
+		<div class="page-grid{% if page.toc == false %} no-toc{% endif %}">
+			<article class="prose">
+				<p class="crumb"><a href="{{ '/' | relative_url }}">selfdriven.tel</a>{% if page.url != '/services/' %} / <a href="{{ '/services/' | relative_url }}">Services</a>{% endif %}{% for c in page.crumbs %} / {% if c.url %}<a href="{{ c.url | relative_url }}">{{ c.label }}</a>{% else %}{{ c.label | escape }}{% endif %}{% endfor %}</p>
+{{ content }}
+				<nav class="page-nav" aria-label="Page navigation">
+					{% if page.url == '/services/' %}<a href="{{ '/' | relative_url }}">&larr; selfdriven.tel</a>{% else %}<a href="{{ '/services/' | relative_url }}">&larr; Services</a>{% endif %}
+				</nav>
+			</article>
+			{% unless page.toc == false %}
+			<aside class="toc" aria-label="On this page">
+				<p class="toc-label">On this page</p>
+				<ol id="toc-list"></ol>
+			</aside>
+			{% endunless %}
+		</div>
+{% unless page.toc == false %}
+<script>
+	/* Build the "On this page" list from the page's h2 headings. */
+	(function(){
+		var list=document.getElementById('toc-list');
+		var heads=document.querySelectorAll('.prose h2');
+		if(!list||heads.length<2){var g=document.querySelector('.page-grid');if(g)g.classList.add('no-toc');var t=document.querySelector('.toc');if(t)t.hidden=true;return;}
+		heads.forEach(function(h,i){
+			if(!h.id)h.id='section-'+(i+1);
+			var li=document.createElement('li'),a=document.createElement('a');
+			a.href='#'+h.id;a.textContent=h.textContent;li.appendChild(a);list.appendChild(li);
+		});
+	})();
+</script>
+{% endunless %}

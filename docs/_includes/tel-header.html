@@ -1,0 +1,10 @@
+	<header class="header">
+		<a class="logo" href="{{ '/' | relative_url }}"><img class="logo-tel" src="{{ '/assets/img/selfdriven-logo-tel-flamingo-transparent.png' | relative_url }}" alt="selfdriven tel" width="1770" height="680" /></a>
+		<nav class="nav" aria-label="Main navigation">
+			<a href="{{ '/#unetwork' | relative_url }}">Unetwork</a>
+			<a href="{{ '/become-an-operator' | relative_url }}"{% if page.url == '/become-an-operator' %} aria-current="page"{% endif %}>Get Started</a>
+			<a href="{{ '/become-an-actuation-facilitator' | relative_url }}"{% if page.url == '/become-an-actuation-facilitator' %} aria-current="page"{% endif %}>Facilitators</a>
+			<a href="{{ '/services/' | relative_url }}"{% if page.url contains '/services' %} aria-current="page"{% endif %}>Services</a>
+			<a href="{{ '/contact' | relative_url }}"{% if page.url == '/contact' %} aria-current="page"{% endif %}>Contact</a>
+		</nav>
+	</header>
